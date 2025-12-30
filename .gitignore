@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+
+# Build output
+dist/
+build/
+
+# Uploaded files
+uploads/
+
+# Local DB files (if any)
+*.sqlite
+*.db

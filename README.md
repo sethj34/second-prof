@@ -67,9 +67,6 @@ CREATE TABLE IF NOT EXISTS files (
 
 4. Install Dependencies & Run:
 ```
-# Install backend deps
 npm install
-
-# Run the server
 node server.js
 ```
